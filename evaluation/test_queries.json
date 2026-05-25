@@ -1,0 +1,260 @@
+[
+  {
+    "query": "Em bị mụn đầu đen và đầu trắng ở vùng mũi và trán, da nhờn nhiều",
+    "relevant_diseases": ["Mụn trứng cá thông thường (Acne Vulgaris)"]
+  },
+  {
+    "query": "Mặt em nổi mụn bọc to, đỏ, đau nhức sâu dưới da, cứng",
+    "relevant_diseases": ["Mụn viêm nặng (Mụn bọc, mụn nang - Cystic Acne)"]
+  },
+  {
+    "query": "Mụn cứ tới kỳ kinh nguyệt là nổi nhiều ở cằm và quai hàm",
+    "relevant_diseases": ["Mụn nội tiết (Hormonal Acne)"]
+  },
+  {
+    "query": "Da em sần sùi, có nhiều nốt nhỏ li ti dưới bề mặt, không thấy đầu mụn rõ",
+    "relevant_diseases": ["Mụn ẩn (Closed Comedones)"]
+  },
+  {
+    "query": "Em bị nhiều mụn nhỏ đều nhau ở trán và lưng trên, ngứa, đã uống kháng sinh không đỡ",
+    "relevant_diseases": ["Mụn nấm (Fungal Acne / Malassezia Folliculitis)"]
+  },
+  {
+    "query": "Sau khi dùng kem trộn corticoid, mặt em nổi mụn đỏ và mủ rầm rộ",
+    "relevant_diseases": ["Mụn do dùng thuốc / Mụn corticoid (Steroid Acne)"]
+  },
+  {
+    "query": "Em đổi kem dưỡng mới được vài tuần thì da bít tắc, nổi mụn ẩn ở má",
+    "relevant_diseases": ["Mụn do mỹ phẩm (Acne Cosmetica)"]
+  },
+  {
+    "query": "Đeo khẩu trang cả ngày, mặt em nổi mụn ở cằm và hai bên má, đỏ kích ứng",
+    "relevant_diseases": ["Mụn cơ học do khẩu trang (Acne Mechanica / Maskne)"]
+  },
+  {
+    "query": "Sau khi đi biển về, trán em nổi nhiều sẩn đỏ nhỏ đều nhau, không có đầu đen",
+    "relevant_diseases": ["Mụn do nắng (Acne Aestivalis / Mallorca Acne)"]
+  },
+  {
+    "query": "Em bị mụn viêm và mủ ở ngực và lưng, mặc đồ cọ vào thấy đau",
+    "relevant_diseases": ["Mụn vùng ngực, lưng (Truncal Acne / Bacne)"]
+  },
+  {
+    "query": "Cháu 14 tuổi bắt đầu nổi mụn đầu đen ở mũi, mụn viêm ở má, da dầu",
+    "relevant_diseases": ["Mụn tuổi dậy thì (Adolescent Acne)"]
+  },
+  {
+    "query": "Em 28 tuổi vẫn bị mụn viêm sâu ở cằm và hàm, da không còn dầu như hồi teen",
+    "relevant_diseases": ["Mụn trưởng thành (Adult Acne)"]
+  },
+  {
+    "query": "Em đang mang thai 3 tháng, mặt nổi nhiều mụn viêm, có dùng được Retinoid không",
+    "relevant_diseases": ["Mụn ở phụ nữ mang thai (Pregnancy Acne)"]
+  },
+  {
+    "query": "Bé nhà em mới 3 tuần tuổi, mặt nổi nhiều nốt đỏ và mụn mủ trắng",
+    "relevant_diseases": ["Mụn trẻ sơ sinh (Neonatal Acne)"]
+  },
+  {
+    "query": "Em bị mụn nội tiết dai dẳng, kinh nguyệt không đều, có rậm lông và tăng cân",
+    "relevant_diseases": ["Mụn do PCOS (Hội chứng buồng trứng đa nang)", "Mụn nội tiết (Hormonal Acne)"]
+  },
+  {
+    "query": "Em nam 22 tuổi bị nhiều mụn nang lớn liên kết với nhau ở mặt và lưng, có sẹo nặng",
+    "relevant_diseases": ["Mụn cụm (Acne Conglobata)"]
+  },
+  {
+    "query": "Em uống nhiều loại kháng sinh trị mụn 6 tháng không đỡ, mụn vẫn tái phát",
+    "relevant_diseases": ["Mụn do vi khuẩn kháng thuốc"]
+  },
+  {
+    "query": "Mỗi lần ăn đồ ngọt, uống sữa, thức khuya là mụn lại bùng phát",
+    "relevant_diseases": ["Mụn do chế độ ăn và lối sống"]
+  },
+  {
+    "query": "Mụn của em đã hết nhưng để lại sẹo rỗ sâu và sẹo lượn sóng trên má",
+    "relevant_diseases": ["Sẹo mụn (Post-Acne Scarring)"]
+  },
+  {
+    "query": "Sau khi hết mụn em bị nhiều vết thâm nâu phẳng ở chỗ mụn cũ, đậm hơn khi ra nắng",
+    "relevant_diseases": ["Thâm sau mụn (Post-Inflammatory Hyperpigmentation - PIH)"]
+  },
+  {
+    "query": "Em có nhiều nốt trắng cứng nhỏ quanh mắt, không đỏ không đau, không nặn được",
+    "relevant_diseases": ["Mụn cám (Milia)"]
+  },
+  {
+    "query": "Hai bên má em đỏ ửng dai dẳng, có mạch máu nổi rõ, có sẩn đỏ giống mụn nhưng không có đầu đen",
+    "relevant_diseases": ["Rosacea (Chứng đỏ mặt - hay nhầm với mụn)"]
+  },
+  {
+    "query": "Cằm và ria mép em có nhiều nốt mủ nhỏ ở chân lông, có lông mọc giữa nốt",
+    "relevant_diseases": ["Viêm nang lông (Folliculitis - hay nhầm với mụn mủ)"]
+  },
+  {
+    "query": "Quanh miệng em có sẩn đỏ và mụn nhỏ, có vùng da bình thường sát môi, sau dùng kem có corticoid",
+    "relevant_diseases": ["Viêm da quanh miệng (Perioral Dermatitis - hay nhầm với mụn quanh miệng)"]
+  },
+  {
+    "query": "Mặt ngoài cánh tay và hai bên má em sần sùi như da gà, nhiều nốt nhỏ từ nhỏ đã có",
+    "relevant_diseases": ["Dày sừng nang lông (Keratosis Pilaris - hay nhầm với mụn ẩn)"]
+  },
+  {
+    "query": "Da em vừa nhờn vừa có mụn đầu trắng và mụn viêm đỏ ở trán và mũi",
+    "relevant_diseases": [
+      "Mụn trứng cá thông thường (Acne Vulgaris)",
+      "Mụn ẩn (Closed Comedones)"
+    ]
+  },
+  {
+    "query": "Mụn bùng phát mạnh khi em stress công việc và thiếu ngủ kéo dài",
+    "relevant_diseases": [
+      "Mụn do chế độ ăn và lối sống",
+      "Mụn trưởng thành (Adult Acne)"
+    ]
+  },
+  {
+    "query": "Em bị mụn nhiều ở lưng sau khi tập gym ra nhiều mồ hôi",
+    "relevant_diseases": ["Mụn vùng ngực, lưng (Truncal Acne / Bacne)"]
+  },
+  {
+    "query": "Mặt em đang dùng kem làm trắng cấp tốc thì nổi mụn mủ đối xứng hai bên má",
+    "relevant_diseases": ["Mụn do dùng thuốc / Mụn corticoid (Steroid Acne)"]
+  },
+  {
+    "query": "Em 16 tuổi bị mụn đầu trắng nhiều ở vùng chữ T, da rất dầu",
+    "relevant_diseases": ["Mụn tuổi dậy thì (Adolescent Acne)", "Mụn trứng cá thông thường (Acne Vulgaris)"]
+  },
+  {
+    "query": "Em nam 17 tuổi bùng phát mụn nặng kèm sốt cao, đau khớp, có loét",
+    "relevant_diseases": ["Mụn bùng phát kèm sốt (Acne Fulminans)"]
+  },
+  {
+    "query": "Em đã uống doxycycline 5 tháng, giờ nổi mụn mủ nhỏ quanh mũi và môi trên",
+    "relevant_diseases": ["Viêm nang lông gram âm (Gram-negative Folliculitis)"]
+  },
+  {
+    "query": "Em làm công nhân hóa chất, mặt nổi nhiều nang to và mụn đầu đen lớn sau tai",
+    "relevant_diseases": ["Mụn do hóa chất (Chloracne)"]
+  },
+  {
+    "query": "Em làm thợ cơ khí, mu bàn tay và cẳng tay nổi mụn nhiều, hết khi nghỉ phép",
+    "relevant_diseases": ["Mụn nghề nghiệp (Occupational Acne)"]
+  },
+  {
+    "query": "Em hay tự cào nặn mụn, mặt nhiều vết trầy xước và đóng vảy đỏ",
+    "relevant_diseases": ["Mụn do tự cào nặn (Acne Excoriée)"]
+  },
+  {
+    "query": "Em hay dùng sáp vuốt tóc, trán và thái dương nổi nhiều mụn đầu đen dày",
+    "relevant_diseases": ["Mụn do dầu sáp tóc (Pomade Acne)"]
+  },
+  {
+    "query": "Em chuyển từ Nhật về Việt Nam, lưng và ngực nổi nhiều mụn nang lớn",
+    "relevant_diseases": ["Mụn nhiệt đới (Acne Tropica / Tropical Acne)"]
+  },
+  {
+    "query": "Mụn của em chỉ bùng phát 1 tuần trước kỳ kinh ở cằm rồi tự hết",
+    "relevant_diseases": ["Mụn tiền kinh nguyệt (Premenstrual Acne Flare)", "Mụn nội tiết (Hormonal Acne)"]
+  },
+  {
+    "query": "Em nữ 25 tuổi đột ngột nổi nhiều mụn nang lớn rất đỏ chỉ trên mặt sau khi stress nặng",
+    "relevant_diseases": ["Pyoderma Faciale (Rosacea Fulminans)"]
+  },
+  {
+    "query": "Em đang uống thuốc lithium điều trị tâm thần, mặt và lưng đột nhiên nổi mụn đồng nhất",
+    "relevant_diseases": ["Mụn do thuốc khác (Drug-induced Acne không corticoid)"]
+  },
+  {
+    "query": "Em nam có lông xoăn, sau khi cạo râu thì cằm nổi sẩn đỏ và lông quặp đâm vào da",
+    "relevant_diseases": ["Pseudofolliculitis Barbae (Mụn do cạo râu - hay nhầm với mụn cằm)"]
+  },
+  {
+    "query": "Em 45 tuổi có nhiều sẩn vàng nhỏ lõm giữa ở trán, không đau không viêm",
+    "relevant_diseases": ["Tăng sản tuyến bã (Sebaceous Hyperplasia - hay nhầm với mụn ẩn)"]
+  },
+  {
+    "query": "Em có nhiều sẩn nhỏ vàng nâu đối xứng quanh mắt và mí mắt, không có đầu đen",
+    "relevant_diseases": ["Acne Agminata (Lupus Miliaris Disseminatus Faciei - hay nhầm với mụn viêm)"]
+  },
+  {
+    "query": "Bé nhà em 6 tháng tuổi nổi mụn đầu đen và mụn viêm trên má, không tự khỏi",
+    "relevant_diseases": ["Mụn nhũ nhi (Infantile Acne)"]
+  },
+  {
+    "query": "Con em 5 tuổi nổi mụn ở mặt và có lông mu, mùi cơ thể như người lớn",
+    "relevant_diseases": ["Mụn trẻ em giữa (Mid-Childhood Acne)"]
+  },
+  {
+    "query": "Em 50 tuổi tiền mãn kinh, mới nổi mụn viêm ở cằm và hàm, da khô hơn trước",
+    "relevant_diseases": ["Mụn tiền mãn kinh và mãn kinh (Perimenopausal/Menopausal Acne)"]
+  },
+  {
+    "query": "Em bị nốt viêm sâu tái đi tái lại ở nách và bẹn, vỡ ra chảy mủ hôi, có sẹo cầu nối",
+    "relevant_diseases": ["Mụn ngược / Hidradenitis Suppurativa (Acne Inversa)"]
+  },
+  {
+    "query": "Em bị mụn nặng kèm đau khớp ức và mụn mủ ở lòng bàn tay",
+    "relevant_diseases": ["Hội chứng SAPHO"]
+  },
+  {
+    "query": "Em nam tóc xoăn cứng, gáy nổi mụn cứng và sẹo lồi sau khi cắt tóc sát",
+    "relevant_diseases": ["Acne Keloidalis Nuchae (Mụn sẹo lồi gáy)"]
+  },
+  {
+    "query": "Em bị mụn nặng và rậm lông kiểu nam giới, trầm giọng, kinh nguyệt không có",
+    "relevant_diseases": ["Mụn do cường androgen (CAH, Cushing, U tuyến thượng thận)"]
+  },
+  {
+    "query": "Em rửa mặt 4-5 lần/ngày dùng máy rửa mặt mà mụn càng nhiều, da đỏ kích ứng",
+    "relevant_diseases": ["Acne Detergicans (Mụn do rửa mặt quá nhiều)"]
+  },
+  {
+    "query": "Em ăn nhiều rong biển và muối iod cao, đột ngột nổi mụn mủ to lan toàn thân",
+    "relevant_diseases": ["Mụn do iodine và bromide (Halogenoderma)"]
+  },
+  {
+    "query": "Em tập gym dùng testosterone, vai và lưng nổi mụn nang lớn, đỏ và đau",
+    "relevant_diseases": ["Mụn do Anabolic Steroid (Bodybuilder Acne)"]
+  },
+  {
+    "query": "Em có sẩn nhỏ ở da đầu đóng vảy đen hoại tử, để lại sẹo điểm nhỏ",
+    "relevant_diseases": ["Acne Necrotica (Acne Necrotica Miliaris)"]
+  },
+  {
+    "query": "Mặt em sưng phù dai dẳng vùng trán và gốc mũi, ấn không lõm, kéo dài nhiều tháng",
+    "relevant_diseases": ["Solid Facial Edema (Bệnh Morbihan)"]
+  },
+  {
+    "query": "Em có một vùng da bẩm sinh nhiều mụn đầu đen lớn xếp thành đường thẳng",
+    "relevant_diseases": ["Nevus Comedonicus (Bớt mụn đầu đen bẩm sinh)"]
+  },
+  {
+    "query": "Em có nhiều nang nhỏ mềm ở ngực và lưng, chích ra dịch dầu vàng",
+    "relevant_diseases": ["Steatocystoma Multiplex (Đa nang tuyến bã)"]
+  },
+  {
+    "query": "Em đang dùng cetuximab điều trị ung thư đại tràng, mặt và lưng nổi nhiều sẩn đỏ và mụn mủ",
+    "relevant_diseases": ["Mụn EGFR inhibitor (Acneiform Eruption do thuốc ung thư đích)"]
+  },
+  {
+    "query": "Em cao tuổi suy giảm miễn dịch, mặt nổi sẩn đỏ và mụn mủ quanh mắt mũi, châm chích",
+    "relevant_diseases": ["Demodex Folliculitis (Demodicosis)"]
+  },
+  {
+    "query": "Sau khi tắm jacuzzi 2 ngày, mông và đùi em nổi nhiều sẩn đỏ và mụn mủ ngứa",
+    "relevant_diseases": ["Hot Tub Folliculitis (Viêm nang lông Pseudomonas)"]
+  },
+  {
+    "query": "Em bị HIV, mặt và thân nổi nhiều sẩn ngứa dữ dội ảnh hưởng giấc ngủ",
+    "relevant_diseases": ["Eosinophilic Folliculitis (HIV-associated)"]
+  },
+  {
+    "query": "Em nam 60 tuổi, mũi to phình lên dày sần sùi nhiều năm nay",
+    "relevant_diseases": ["Rosacea Phymatous (Rhinophyma - Mũi dày)"]
+  },
+  {
+    "query": "Em bị đỏ mắt khô mắt cộm sạn, kèm rosacea ở má, hay bị lẹo tái phát",
+    "relevant_diseases": ["Rosacea Ocular (Rosacea ở mắt)"]
+  }
+]

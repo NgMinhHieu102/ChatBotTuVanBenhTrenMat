@@ -1,0 +1,898 @@
+[
+  {
+    "disease": "Mụn trứng cá thông thường (Acne Vulgaris)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn đầu trắng (comedone kín)",
+      "Mụn đầu đen (comedone mở)",
+      "Mụn viêm đỏ nhỏ (papule)",
+      "Mụn mủ trắng vàng nhỏ (pustule)",
+      "Da dầu nhiều, đặc biệt vùng chữ T",
+      "Lỗ chân lông to ở mũi và má"
+    ],
+    "causes": "Tăng tiết bã nhờn, tắc nghẽn lỗ chân lông do tế bào chết, vi khuẩn Cutibacterium acnes (P. acnes), thay đổi hormone tuổi dậy thì",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Rửa mặt 2 lần/ngày bằng sữa rửa mặt dịu nhẹ pH 5.5, dùng sản phẩm chứa Salicylic Acid 1-2% hoặc Benzoyl Peroxide 2.5-5%, có thể dùng thêm Retinoid bôi (Adapalene 0.1%), không nặn mụn, tránh chạm tay lên mặt, thay vỏ gối thường xuyên, dùng kem chống nắng không gây bít tắc (non-comedogenic)",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn viêm nặng (Mụn bọc, mụn nang - Cystic Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn sưng to, đỏ, đau nhức sâu dưới da",
+      "Mụn chứa mủ lớn (pustule)",
+      "Nốt cứng dưới da không có đầu (nodule)",
+      "Mụn nang chứa dịch sâu (cyst)",
+      "Có thể để lại sẹo rỗ, sẹo lồi",
+      "Đau khi chạm vào, có thể nhiều mụn liền kề"
+    ],
+    "causes": "Viêm nhiễm sâu trong nang lông, hormone androgen tăng cao, di truyền, stress kéo dài, vi khuẩn P. acnes phát triển mạnh",
+    "severity": "Nặng",
+    "advice": "Cần khám bác sĩ da liễu sớm, không tự ý nặn mụn vì dễ nhiễm trùng và để lại sẹo. Có thể cần dùng kháng sinh đường uống (Doxycycline, Minocycline), Isotretinoin (Accutane) khi nặng, hoặc tiêm corticoid nội tổn thương",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn nội tiết (Hormonal Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn tập trung ở vùng cằm, hàm dưới, hai bên má dưới",
+      "Mụn bùng phát theo chu kỳ kinh nguyệt (thường 1 tuần trước kỳ kinh)",
+      "Mụn viêm sâu, đau, không có đầu",
+      "Da dầu nhiều hơn trước kỳ kinh",
+      "Có thể kèm rậm lông, kinh nguyệt không đều"
+    ],
+    "causes": "Mất cân bằng hormone androgen-estrogen, hội chứng buồng trứng đa nang (PCOS), stress làm tăng cortisol, dùng/ngừng thuốc tránh thai, tuổi tiền mãn kinh",
+    "severity": "Trung bình",
+    "advice": "Dùng Retinoid bôi và Benzoyl Peroxide ổn định. Trường hợp dai dẳng có thể cân nhắc thuốc tránh thai phối hợp hoặc Spironolactone (kê đơn). Nếu nghi PCOS cần xét nghiệm hormone và khám nội tiết. Hạn chế đường tinh luyện và sữa bò có thể giúp giảm bùng phát",
+    "recommended_specialty": "Da liễu kết hợp Nội tiết"
+  },
+  {
+    "disease": "Mụn ẩn (Closed Comedones)",
+    "category": "acne",
+    "symptoms": [
+      "Da sần sùi, có nhiều nốt nhỏ li ti dưới bề mặt da",
+      "Không thấy đầu mụn rõ, không viêm đỏ",
+      "Sờ vào thấy gồ ghề, đặc biệt ở trán, má, cằm",
+      "Khó nặn ra, có thể tồn tại nhiều tháng",
+      "Đôi khi chuyển thành mụn viêm khi bị kích ứng"
+    ],
+    "causes": "Lỗ chân lông bị bít kín bởi keratin và bã nhờn, tế bào chết tích tụ, dùng mỹ phẩm gây bít tắc, thiếu tẩy tế bào chết",
+    "severity": "Nhẹ",
+    "advice": "Dùng BHA (Salicylic Acid 2%) hoặc AHA (Glycolic Acid) để tẩy tế bào chết hoá học, kết hợp Retinoid bôi (Adapalene, Tretinoin) ban đêm. Tránh sản phẩm gây bít tắc, kiên trì 8-12 tuần để thấy hiệu quả. Có thể peel da nhẹ hoặc lấy nhân mụn chuẩn y khoa tại phòng khám",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn nấm (Fungal Acne / Malassezia Folliculitis)",
+    "category": "acne",
+    "symptoms": [
+      "Nhiều nốt mụn nhỏ đều nhau, kích thước gần bằng nhau",
+      "Tập trung thành cụm ở trán, thái dương, ngực, lưng trên",
+      "Ngứa nhẹ đến vừa (khác mụn thường ít ngứa)",
+      "Không có nhân trắng/đen, là sẩn đỏ hoặc mủ nhỏ",
+      "Bùng phát khi đổ mồ hôi, mặc đồ kín, dùng kháng sinh dài ngày"
+    ],
+    "causes": "Nấm men Malassezia phát triển quá mức trong nang lông, môi trường ẩm ướt, dùng kháng sinh kéo dài làm mất cân bằng hệ vi sinh da, dầu chứa axit béo nuôi dưỡng nấm",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Phân biệt với mụn thường vì điều trị khác hẳn - mụn thường không đáp ứng kháng sinh. Dùng dầu gội kháng nấm chứa Ketoconazole 2% hoặc Selenium Sulfide bôi lên vùng da 5-10 phút rồi rửa, 2-3 lần/tuần. Có thể cần Itraconazole đường uống nếu nặng. Tránh dầu thực vật và mỹ phẩm chứa ester axit béo",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn do dùng thuốc / Mụn corticoid (Steroid Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn đỏ, mụn mủ xuất hiện đột ngột và đồng loạt",
+      "Phân bố đối xứng hai bên, đặc biệt vùng má, cằm",
+      "Khởi phát sau khi dùng kem trộn, kem corticoid không kê đơn",
+      "Da mỏng đỏ, dễ nóng rát, có thể có giãn mạch",
+      "Bùng phát mạnh khi ngừng đột ngột (rebound)"
+    ],
+    "causes": "Lạm dụng corticoid bôi tại chỗ (kem trộn, kem làm trắng cấp tốc), dùng corticoid toàn thân kéo dài, các thuốc khác như Lithium, Isoniazid, một số thuốc chống động kinh",
+    "severity": "Trung bình đến nặng",
+    "advice": "Cần khám bác sĩ da liễu để xử lý đúng cách. Không ngừng corticoid đột ngột nếu đã dùng lâu vì sẽ bùng phát nặng - cần giảm liều từ từ. Dùng kem dưỡng phục hồi hàng rào da (ceramide, panthenol), tránh dùng tiếp các kem trộn, kiên nhẫn vì da cần 3-6 tháng phục hồi",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn do mỹ phẩm (Acne Cosmetica)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn đầu trắng, mụn ẩn nhỏ tập trung ở vùng dùng mỹ phẩm",
+      "Da bít tắc, sần sùi",
+      "Xuất hiện trong vài tuần sau khi đổi sản phẩm mới",
+      "Thường ở má, trán, vùng quanh miệng",
+      "Không viêm dữ dội như mụn nội tiết"
+    ],
+    "causes": "Sử dụng mỹ phẩm chứa thành phần gây bít tắc (comedogenic) như dầu khoáng nặng, isopropyl myristate, lanolin, một số silicone. Lớp trang điểm dày, không tẩy trang kỹ",
+    "severity": "Nhẹ",
+    "advice": "Ngưng sản phẩm nghi ngờ, chuyển sang mỹ phẩm ghi 'non-comedogenic' hoặc 'oil-free'. Tẩy trang 2 bước (dầu/micellar + sữa rửa mặt) mỗi tối. Dùng BHA 1-2% giúp thông thoáng lỗ chân lông. Thường cải thiện sau 4-8 tuần",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn cơ học do khẩu trang (Acne Mechanica / Maskne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn tập trung ở vùng cằm, quai hàm, hai bên má (vùng tiếp xúc khẩu trang)",
+      "Hỗn hợp mụn ẩn, mụn viêm và mụn mủ nhỏ",
+      "Da đỏ, kích ứng, có thể nổi mẩn",
+      "Tăng nặng khi đeo khẩu trang lâu hoặc thời tiết nóng ẩm",
+      "Có thể kèm viêm da kích ứng do ma sát"
+    ],
+    "causes": "Ma sát cơ học giữa khẩu trang và da, môi trường ẩm-nóng dưới khẩu trang làm vi khuẩn và nấm phát triển, mồ hôi và bã nhờn bị giữ lại, hoá chất từ khẩu trang",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Dùng khẩu trang vải mềm cotton bên trong khẩu trang y tế, thay khẩu trang mỗi 4 giờ hoặc khi ẩm. Rửa mặt sạch sau khi tháo khẩu trang, hạn chế trang điểm dày dưới khẩu trang, dùng kem dưỡng nhẹ phục hồi hàng rào da. Sản phẩm BHA 2% và Niacinamide giúp giảm viêm",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn do nắng (Acne Aestivalis / Mallorca Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Sẩn đỏ nhỏ đồng nhất, đôi khi mụn mủ",
+      "Tập trung ở trán, thái dương, cánh tay, vai - vùng tiếp xúc nắng",
+      "Bùng phát vào mùa hè hoặc sau đi du lịch biển",
+      "Có thể ngứa nhẹ",
+      "Khác mụn thường ở chỗ không có mụn đầu đen/đầu trắng"
+    ],
+    "causes": "Tia UV làm thay đổi bã nhờn, phản ứng nang lông với một số thành phần kem chống nắng (đặc biệt loại oxybenzone gốc dầu), tăng tiết mồ hôi mùa nóng",
+    "severity": "Nhẹ",
+    "advice": "Dùng kem chống nắng dạng gel/lỏng không chứa dầu, ưu tiên kem chống nắng vật lý (zinc oxide, titanium dioxide). Hạn chế phơi nắng 10h-15h, dùng mũ nón che chắn. Dùng Salicylic Acid để giảm viêm. Triệu chứng thường tự cải thiện vào mùa thu",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn vùng ngực, lưng (Truncal Acne / Bacne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn viêm, mụn mủ ở ngực, lưng trên, vai",
+      "Có thể kèm mụn ở mặt hoặc xuất hiện độc lập",
+      "Để lại thâm và sẹo rộng",
+      "Đôi khi đau khi cọ xát quần áo",
+      "Bùng phát sau tập thể thao đổ mồ hôi"
+    ],
+    "causes": "Lỗ chân lông vùng ngực-lưng có nhiều tuyến bã nhờn, mồ hôi và ma sát quần áo gây bít tắc, dùng dầu xả tóc bám lên lưng, thay đổi hormone",
+    "severity": "Trung bình",
+    "advice": "Tắm ngay sau khi đổ mồ hôi nhiều, dùng sữa tắm chứa Benzoyl Peroxide 4-5% hoặc Salicylic Acid 2%. Mặc quần áo cotton thoáng khí, gội đầu trước khi tắm để dầu xả không bám lên lưng. Trường hợp nặng cần kháng sinh đường uống hoặc Isotretinoin",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn tuổi dậy thì (Adolescent Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Khởi phát từ 10-13 tuổi, đỉnh điểm 14-19 tuổi",
+      "Mụn đầu đen, đầu trắng nhiều ở vùng chữ T (trán, mũi)",
+      "Mụn viêm đỏ trên má và cằm",
+      "Da dầu, lỗ chân lông to",
+      "Có thể kèm mụn ngực, lưng"
+    ],
+    "causes": "Tăng vọt hormone androgen tuổi dậy thì làm tuyến bã nhờn hoạt động mạnh, di truyền, chế độ ăn nhiều đường-sữa, stress học hành",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Vệ sinh da đúng cách, không nặn mụn. Dùng Salicylic Acid hoặc Benzoyl Peroxide nồng độ thấp khởi đầu. Tránh chạm tay lên mặt, thay vỏ gối hàng tuần, hạn chế đồ ngọt và sữa. Mụn thường giảm dần sau 20 tuổi. Trường hợp viêm nặng cần khám da liễu sớm để tránh sẹo",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn trưởng thành (Adult Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Xuất hiện sau 25 tuổi, có thể là mụn dai dẳng hoặc khởi phát mới",
+      "Tập trung ở nửa dưới mặt: cằm, hàm, quanh miệng",
+      "Mụn viêm sâu, đau, ít mụn đầu đen hơn tuổi dậy thì",
+      "Da hỗn hợp hoặc khô (khác da dầu của tuổi teen)",
+      "Bùng phát theo stress hoặc chu kỳ kinh"
+    ],
+    "causes": "Hormone không ổn định ở tuổi trưởng thành, stress công việc, thiếu ngủ, mỹ phẩm không phù hợp, có thể do PCOS hoặc rối loạn nội tiết khác",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Dùng Retinoid bôi (Tretinoin, Adapalene) ban đêm, kết hợp dưỡng ẩm tốt vì da trưởng thành nhạy cảm hơn. Niacinamide giúp giảm viêm. Nếu liên quan hormone cần khám nội tiết, có thể cần Spironolactone hoặc thuốc tránh thai phối hợp. Quản lý stress và ngủ đủ giấc rất quan trọng",
+    "recommended_specialty": "Da liễu kết hợp Nội tiết"
+  },
+  {
+    "disease": "Mụn ở phụ nữ mang thai (Pregnancy Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Bùng phát mạnh trong 3 tháng đầu thai kỳ",
+      "Mụn viêm đỏ, sưng đau ở cằm và hàm",
+      "Da nhờn nhiều hơn bình thường",
+      "Có thể giảm hoặc tăng trong các tam cá nguyệt sau",
+      "Thường tự hết sau sinh vài tháng"
+    ],
+    "causes": "Hormone progesterone tăng cao trong thai kỳ kích thích tuyến bã nhờn, thay đổi miễn dịch, tăng cân và đổ mồ hôi nhiều hơn",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "TUYỆT ĐỐI KHÔNG dùng Retinoid bôi (Tretinoin, Adapalene), Isotretinoin uống, Salicylic Acid liều cao, hoặc kháng sinh nhóm Tetracycline khi mang thai. An toàn: Azelaic Acid, Benzoyl Peroxide nồng độ thấp (2.5%), Erythromycin bôi (theo bác sĩ kê). Vệ sinh nhẹ nhàng, dưỡng ẩm tốt. Luôn hỏi ý kiến bác sĩ sản khoa và da liễu trước khi dùng bất kỳ thuốc nào",
+    "recommended_specialty": "Sản phụ khoa kết hợp Da liễu"
+  },
+  {
+    "disease": "Mụn trẻ sơ sinh (Neonatal Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Nốt đỏ nhỏ và mụn mủ trắng ở mặt trẻ sơ sinh (0-6 tuần tuổi)",
+      "Tập trung ở má, mũi, trán",
+      "Không có mụn đầu đen",
+      "Trẻ vẫn bú và phát triển bình thường",
+      "Tự khỏi trong vài tuần đến vài tháng"
+    ],
+    "causes": "Hormone từ mẹ truyền qua trong thai kỳ kích thích tuyến bã nhờn của trẻ, có thể liên quan đến nấm Malassezia trên da bé",
+    "severity": "Nhẹ - thường tự khỏi",
+    "advice": "Không cần điều trị đặc hiệu, mụn tự hết. Vệ sinh nhẹ nhàng bằng nước ấm, KHÔNG bôi kem trị mụn của người lớn lên da bé, không chà xát mạnh, tránh dùng dầu massage gây bít tắc. Nếu mụn lan rộng, có mủ vàng, kèm sốt hoặc kéo dài quá 6 tháng cần khám nhi/da liễu",
+    "recommended_specialty": "Nhi khoa kết hợp Da liễu"
+  },
+  {
+    "disease": "Mụn do PCOS (Hội chứng buồng trứng đa nang)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn nội tiết dai dẳng ở cằm, hàm, cổ, ngực",
+      "Mụn viêm sâu, đau, hay tái phát",
+      "Kinh nguyệt không đều hoặc vô kinh",
+      "Rậm lông mặt, ngực, bụng",
+      "Tăng cân, kháng insulin, có thể khó có thai"
+    ],
+    "causes": "Hội chứng buồng trứng đa nang gây tăng androgen, kháng insulin làm tăng IGF-1 kích thích tuyến bã nhờn và sản xuất androgen",
+    "severity": "Trung bình đến nặng",
+    "advice": "Cần chẩn đoán bằng khám phụ khoa, siêu âm buồng trứng và xét nghiệm hormone (testosterone, DHEA-S, LH/FSH, insulin). Điều trị kết hợp: thuốc tránh thai phối hợp, Spironolactone, Metformin nếu có kháng insulin. Giảm cân và chế độ ăn ít carbohydrate tinh luyện rất quan trọng. Phối hợp da liễu để xử lý mụn",
+    "recommended_specialty": "Sản phụ khoa kết hợp Nội tiết và Da liễu"
+  },
+  {
+    "disease": "Mụn cụm (Acne Conglobata)",
+    "category": "acne",
+    "symptoms": [
+      "Nhiều nốt mụn lớn liên kết với nhau dưới da",
+      "Đường hầm dưới da nối các tổn thương",
+      "Mụn nang chứa mủ, dịch hôi",
+      "Tập trung ở mặt, cổ, ngực, lưng, mông",
+      "Để lại sẹo rỗ sâu, sẹo lồi, sẹo cầu nối",
+      "Thường ở nam giới trẻ, hiếm gặp nhưng nghiêm trọng"
+    ],
+    "causes": "Phản ứng viêm quá mức trong nang lông, có yếu tố di truyền và miễn dịch, có thể liên quan hội chứng SAPHO hoặc hidradenitis suppurativa",
+    "severity": "Nặng",
+    "advice": "Đây là dạng mụn nặng cần khám bác sĩ da liễu chuyên sâu càng sớm càng tốt. Điều trị thường cần Isotretinoin liều cao kéo dài 6-12 tháng, có thể kết hợp corticoid uống ngắn hạn, kháng sinh, dapsone, hoặc thuốc sinh học (anti-TNF). Việc trì hoãn điều trị sẽ để lại sẹo nặng",
+    "recommended_specialty": "Da liễu chuyên sâu"
+  },
+  {
+    "disease": "Mụn do vi khuẩn kháng thuốc",
+    "category": "acne",
+    "symptoms": [
+      "Mụn không cải thiện sau 8-12 tuần điều trị kháng sinh",
+      "Có thể nặng lên dù đang dùng thuốc",
+      "Mụn viêm, mụn mủ tái phát liên tục",
+      "Đã dùng nhiều loại kháng sinh trước đó",
+      "Có thể kèm viêm nang lông gram âm"
+    ],
+    "causes": "Vi khuẩn C. acnes hoặc các vi khuẩn gram âm phát triển kháng kháng sinh do dùng kháng sinh kéo dài hoặc không đúng phác đồ, đơn trị liệu kháng sinh không kết hợp Benzoyl Peroxide",
+    "severity": "Trung bình đến nặng",
+    "advice": "Ngừng kháng sinh đơn trị, chuyển sang phác đồ kết hợp với Benzoyl Peroxide hoặc Retinoid để giảm kháng thuốc. Cân nhắc Isotretinoin uống là lựa chọn dứt điểm. Cấy vi khuẩn và làm kháng sinh đồ nếu nghi ngờ. Giới hạn dùng kháng sinh dưới 3 tháng",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn do chế độ ăn và lối sống",
+    "category": "acne",
+    "symptoms": [
+      "Mụn bùng phát rõ sau ăn đồ ngọt, sữa, fast-food",
+      "Tăng nặng khi thức khuya, stress",
+      "Mụn viêm chủ yếu ở má và cằm",
+      "Da dầu nhiều hơn khi ăn nhiều đồ dầu",
+      "Cải thiện rõ khi điều chỉnh lối sống"
+    ],
+    "causes": "Thực phẩm có chỉ số đường huyết cao (đường, bánh ngọt, gạo trắng) làm tăng insulin và IGF-1, sữa bò chứa hormone tăng trưởng và whey protein, thiếu ngủ làm tăng cortisol và viêm",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Áp dụng chế độ ăn chỉ số đường huyết thấp: ngũ cốc nguyên cám, rau xanh, protein nạc, omega-3 (cá hồi, hạt lanh). Hạn chế đường tinh luyện, sữa bò, đồ chiên. Ngủ đủ 7-8 tiếng, quản lý stress qua thiền/yoga/thể dục. Kết hợp với Retinoid và BHA bôi ngoài da",
+    "recommended_specialty": "Da liễu kết hợp Dinh dưỡng"
+  },
+  {
+    "disease": "Sẹo mụn (Post-Acne Scarring)",
+    "category": "acne",
+    "symptoms": [
+      "Sẹo rỗ (atrophic): icepick (đáy nhọn sâu), boxcar (đáy phẳng rộng), rolling (lượn sóng)",
+      "Sẹo lồi (hypertrophic): gồ cao, đỏ, có thể ngứa",
+      "Sẹo phì đại: sẹo to hơn vết thương ban đầu",
+      "Da không đều màu, lỗ chân lông giãn nhiều",
+      "Tồn tại lâu dài sau khi mụn đã hết"
+    ],
+    "causes": "Tổn thương mô da do mụn viêm sâu, mụn nang, do nặn mụn sai cách, hoặc do mụn không được điều trị kịp thời",
+    "severity": "Mỹ phẩm",
+    "advice": "Cần điều trị mụn đang viêm trước, chống nắng nghiêm ngặt để tránh thâm. Sẹo rỗ: lăn kim, microneedling RF, laser CO2 fractional, TCA Cross, filler. Sẹo lồi: tiêm corticoid nội tổn thương, laser, gel silicone. Cần 5-10 buổi điều trị, kết hợp serum tái tạo (peptide, retinoid, vitamin C). Khám phòng khám da liễu/thẩm mỹ uy tín",
+    "recommended_specialty": "Da liễu thẩm mỹ"
+  },
+  {
+    "disease": "Thâm sau mụn (Post-Inflammatory Hyperpigmentation - PIH)",
+    "category": "acne",
+    "symptoms": [
+      "Vết thâm nâu, đỏ hoặc tím ở vị trí mụn cũ",
+      "Phẳng, không gồ ghề như sẹo",
+      "Đậm hơn khi tiếp xúc nắng",
+      "Có thể tồn tại 3 tháng đến 2 năm",
+      "Phổ biến ở da châu Á, da sẫm màu"
+    ],
+    "causes": "Phản ứng viêm sau mụn làm tế bào sắc tố tăng sản sinh melanin, nặn mụn sai cách làm tổn thương sâu, không chống nắng làm UV kích hoạt sắc tố",
+    "severity": "Mỹ phẩm",
+    "advice": "Chống nắng SPF 30+ hằng ngày là quan trọng nhất. Dùng vitamin C buổi sáng, Niacinamide, Alpha Arbutin, Tranexamic Acid. Ban đêm dùng Retinoid hoặc AHA/BHA. Hydroquinone 2-4% (ngắn hạn, có kê đơn). Peel da hoá học hoặc laser phù hợp tại phòng khám. Kiên trì 2-6 tháng",
+    "recommended_specialty": "Da liễu thẩm mỹ"
+  },
+  {
+    "disease": "Mụn bùng phát kèm sốt (Acne Fulminans)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn nặng bùng phát đột ngột, loét và đóng vảy mủ",
+      "Tổn thương đau dữ dội, có thể chảy máu",
+      "Sốt cao 38-39°C, ớn lạnh, mệt mỏi toàn thân",
+      "Đau khớp, đau cơ, có thể đau xương",
+      "Hay gặp ở nam thiếu niên 13-22 tuổi",
+      "Có thể gặp sau khi bắt đầu Isotretinoin liều cao"
+    ],
+    "causes": "Phản ứng viêm hệ thống quá mức kết hợp tăng androgen tuổi dậy thì, có thể do khởi đầu Isotretinoin liều cao, di truyền, đôi khi liên quan testosterone ngoại sinh (gym/steroid)",
+    "severity": "Rất nặng - cấp cứu da liễu",
+    "advice": "Đây là cấp cứu da liễu, cần nhập viện hoặc khám chuyên sâu NGAY. KHÔNG bắt đầu hoặc tăng Isotretinoin khi đang fulminans. Điều trị bắt buộc dùng Prednisolone uống liều cao trước (4-6 tuần), sau đó mới phối hợp Isotretinoin liều thấp. Có thể cần kháng sinh, dapsone, hoặc thuốc sinh học. KHÔNG tự điều trị tại nhà",
+    "recommended_specialty": "Da liễu chuyên sâu kết hợp Nội khoa"
+  },
+  {
+    "disease": "Viêm nang lông gram âm (Gram-negative Folliculitis)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn mủ nhỏ, nông, đồng nhất bùng phát đột ngột",
+      "Tập trung quanh mũi, môi trên, cằm",
+      "Xảy ra ở người đang dùng kháng sinh trị mụn lâu (4-6 tháng)",
+      "Mụn cũ có vẻ ổn nhưng xuất hiện loại mụn mới khác",
+      "Có thể có nốt sâu hoặc nang ở giai đoạn muộn"
+    ],
+    "causes": "Dùng kháng sinh đường uống dài hạn (Tetracycline, Doxycycline) làm thay đổi hệ vi sinh, vi khuẩn gram âm như Klebsiella, E. coli, Pseudomonas, Proteus xâm nhập nang lông",
+    "severity": "Trung bình",
+    "advice": "Phải khám da liễu để cấy vi khuẩn và làm kháng sinh đồ. Điều trị thường cần ngưng kháng sinh hiện tại, chuyển sang Isotretinoin uống là lựa chọn ưu tiên (hiệu quả cao và phòng tái phát). Có thể dùng Ampicillin hoặc Trimethoprim-Sulfamethoxazole theo kết quả cấy. Không tự dùng kháng sinh khi chưa cấy vi khuẩn",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn do hóa chất (Chloracne)",
+    "category": "acne",
+    "symptoms": [
+      "Nhiều nang lông giãn rộng, mụn đầu đen lớn (comedone đen)",
+      "Nang chứa keratin to dưới da",
+      "Tập trung ở vùng má, sau tai, nách, bìu - không có vùng chữ T",
+      "Có thể kèm vàng da, tổn thương gan, rối loạn thần kinh",
+      "Da khô bất thường, rụng tóc",
+      "Hiếm gặp - thường chỉ ở người tiếp xúc nghề nghiệp"
+    ],
+    "causes": "Tiếp xúc hóa chất nhóm halogen aromatic: dioxin (TCDD), polychlorinated biphenyls (PCB), hexachlorobenzene. Phơi nhiễm nghề nghiệp (công nhân hóa chất), tai nạn công nghiệp, hoặc cố ý đầu độc",
+    "severity": "Trung bình đến nặng - cần đánh giá độc chất hệ thống",
+    "advice": "Nghi ngờ chloracne phải đi khám gấp - đây là dấu hiệu phơi nhiễm độc chất nguy hiểm. Cần loại bỏ nguồn phơi nhiễm, xét nghiệm chức năng gan, thần kinh, tuyến giáp. Mụn có thể tồn tại nhiều năm. Điều trị: Isotretinoin, lấy nhân, phẫu thuật cắt nang lớn. Đăng ký theo dõi sức khỏe nghề nghiệp dài hạn",
+    "recommended_specialty": "Da liễu kết hợp Y học lao động"
+  },
+  {
+    "disease": "Mụn nghề nghiệp (Occupational Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn đầu đen, mụn nang ở vùng tiếp xúc trực tiếp với chất gây bệnh",
+      "Hay gặp ở mu bàn tay, cẳng tay, đùi, mặt",
+      "Phân bố theo vùng tiếp xúc dầu mỡ hoặc quần áo dính dầu",
+      "Bùng phát rõ rệt theo lịch làm việc",
+      "Cải thiện khi nghỉ phép, tái phát khi đi làm lại"
+    ],
+    "causes": "Tiếp xúc với dầu nhớt, dầu cắt gọt kim loại, hắc ín (coal tar), dầu thô, các hydrocarbon nặng. Nghề nghiệp: cơ khí, in ấn, lọc dầu, lao công công nghiệp",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Quan trọng nhất là dùng đồ bảo hộ lao động (găng tay, áo dài tay, tạp dề), tắm rửa ngay sau ca làm. Thay quần áo bám dầu thường xuyên. Dùng xà phòng tẩy dầu chuyên dụng nhưng không quá khô da. Bôi Retinoid và Salicylic Acid. Báo cáo y tế lao động nếu xuất hiện ở nhiều người trong cùng môi trường làm việc",
+    "recommended_specialty": "Da liễu kết hợp Y học lao động"
+  },
+  {
+    "disease": "Mụn do tự cào nặn (Acne Excoriée)",
+    "category": "acne",
+    "symptoms": [
+      "Vết trầy xước, vết loét nhỏ ở vị trí mụn",
+      "Đóng vảy đỏ hoặc nâu sẫm, có thể chảy máu",
+      "Phân bố trong tầm với của tay (trán, má, cằm)",
+      "Sẹo phẳng, tăng/giảm sắc tố tại các điểm cào",
+      "Người bệnh thừa nhận hoặc tự nhiên không kiểm soát được hành vi cào nặn",
+      "Có thể kèm lo âu, trầm cảm, OCD"
+    ],
+    "causes": "Hành vi cào nặn cưỡng bức (skin picking disorder - dermatillomania), thường khởi phát từ một mụn nhỏ và bị làm nặng do tự can thiệp. Liên quan rối loạn lo âu, OCD, stress",
+    "severity": "Trung bình - cần điều trị tâm lý song song",
+    "advice": "Điều trị mụn nguyên phát đồng thời với hành vi. Cắt móng tay ngắn, đeo găng tay khi rảnh, dùng băng dán mỏng che mụn để tránh chạm. Liệu pháp nhận thức - hành vi (CBT) và habit reversal training rất hiệu quả. Có thể cần SSRI (Fluoxetine) nếu kèm OCD/trầm cảm. Khám tâm thần khi cào nặn ảnh hưởng cuộc sống",
+    "recommended_specialty": "Da liễu kết hợp Tâm thần / Tâm lý"
+  },
+  {
+    "disease": "Mụn do dầu sáp tóc (Pomade Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn đầu đen và đầu trắng dày đặc ở trán và thái dương",
+      "Phân bố theo đường viền tóc (chân tóc trán, gáy)",
+      "Da rất bít tắc, sờ thấy gồ ghề",
+      "Liên quan đến việc dùng sáp/gel tạo kiểu tóc thường xuyên",
+      "Cải thiện rõ khi ngừng sản phẩm tóc"
+    ],
+    "causes": "Dầu, sáp, gel, pomade chứa thành phần comedogenic (mineral oil nặng, lanolin, isopropyl myristate, dầu dừa) thấm xuống da trán-thái dương qua mồ hôi và tiếp xúc",
+    "severity": "Nhẹ",
+    "advice": "Ngừng hoặc đổi sản phẩm tạo kiểu tóc sang loại water-based, non-comedogenic. Gội đầu trước khi tắm để dầu trôi xuống không bám vào da. Tránh để tóc rủ xuống trán. Dùng BHA 2% và Retinoid bôi đêm. Cải thiện sau 4-8 tuần",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn nhiệt đới (Acne Tropica / Tropical Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn nang lớn, mụn cụm bùng phát mạnh ở khí hậu nóng ẩm",
+      "Tập trung ở thân (lưng, ngực, mông) - ít ở mặt",
+      "Đau nhức, có thể loét và chảy mủ",
+      "Để lại sẹo nặng",
+      "Cải thiện rõ khi chuyển sang khí hậu mát"
+    ],
+    "causes": "Khí hậu nóng ẩm kéo dài làm tuyến bã nhờn hoạt động quá mức, mồ hôi-bã nhờn ứ đọng dưới quần áo, vi khuẩn phát triển mạnh. Hay gặp ở binh sĩ, công nhân làm việc vùng nhiệt đới, người nước lạnh chuyển đến vùng nóng",
+    "severity": "Trung bình đến nặng",
+    "advice": "Mặc quần áo cotton thoáng khí, tắm 2-3 lần/ngày, giữ da khô. Dùng sữa tắm Benzoyl Peroxide 4-5%. Trường hợp nặng cần kháng sinh đường uống hoặc Isotretinoin. Lý tưởng nhất là chuyển sang môi trường mát hơn nếu có thể. Hỗ trợ điều trị bằng máy lạnh, quạt",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn tiền kinh nguyệt (Premenstrual Acne Flare)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn viêm sâu xuất hiện 7-10 ngày trước kỳ kinh",
+      "Tập trung ở cằm, hàm, có thể kèm cổ",
+      "Da nhờn hơn, lỗ chân lông to ra",
+      "Mụn dịu lại sau khi có kinh 3-5 ngày",
+      "Lặp lại đều đặn theo chu kỳ tháng",
+      "Khác mụn nội tiết toàn diện ở chỗ chỉ bùng phát theo chu kỳ"
+    ],
+    "causes": "Trước kỳ kinh, estrogen giảm nhanh trong khi progesterone-androgen tương đối tăng, làm tuyến bã nhờn hoạt động mạnh. Có thể nặng hơn ở người có hội chứng tiền kinh nguyệt (PMS) nặng",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Dùng phác đồ cơ bản: Retinoid bôi đều đặn cả tháng (không chỉ khi bùng phát), BHA 2% giúp thông thoáng. Theo dõi chu kỳ để chủ động chăm sóc kỹ hơn 1 tuần trước kỳ kinh. Nếu nặng: thuốc tránh thai phối hợp (chứa drospirenone) hoặc Spironolactone. Hạn chế đường-sữa giai đoạn nhạy cảm",
+    "recommended_specialty": "Da liễu kết hợp Sản phụ khoa"
+  },
+  {
+    "disease": "Pyoderma Faciale (Rosacea Fulminans)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn nang lớn, mụn mủ to bùng phát đột ngột chỉ trên mặt",
+      "Tập trung ở giữa mặt: má, cằm, mũi, trán",
+      "Da đỏ rực, sưng phù, đau nhức",
+      "Không có mụn đầu đen điển hình",
+      "Hay gặp ở phụ nữ trẻ 20-30 tuổi",
+      "Có thể bùng phát sau stress nặng, mang thai, hoặc thuốc"
+    ],
+    "causes": "Cơ chế chưa rõ hoàn toàn, có thể là biến thể nặng của rosacea kết hợp phản ứng viêm cấp tính. Yếu tố thúc đẩy: stress, hormone (mang thai, ngừng thuốc tránh thai), nhiễm trùng",
+    "severity": "Nặng - cần điều trị khẩn",
+    "advice": "Khám da liễu chuyên sâu càng sớm càng tốt vì để lại sẹo nặng nếu chậm trễ. Điều trị bắt buộc Prednisolone uống liều cao 4-6 tuần để dập viêm trước, sau đó Isotretinoin liều thấp. Tránh các sản phẩm chăm sóc da kích ứng, dùng dưỡng dịu nhẹ. Nếu mang thai cần phối hợp sản khoa thận trọng",
+    "recommended_specialty": "Da liễu chuyên sâu"
+  },
+  {
+    "disease": "Mụn do thuốc khác (Drug-induced Acne không corticoid)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn đồng nhất (cùng giai đoạn, cùng loại) bùng phát đột ngột",
+      "Phân bố lan rộng, có thể cả vùng hiếm bị mụn (cẳng tay, chân)",
+      "Liên quan thời gian khởi phát với việc bắt đầu thuốc mới",
+      "Không có mụn đầu đen điển hình",
+      "Cải thiện khi ngừng thuốc (nhưng không được tự ý ngừng)"
+    ],
+    "causes": "Lithium (điều trị rối loạn lưỡng cực), Isoniazid (lao), thuốc chống động kinh (phenytoin, carbamazepine), EGFR inhibitor (cetuximab, erlotinib - điều trị ung thư), B12 liều cao, anabolic steroid (gym), một số vitamin B complex",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "TUYỆT ĐỐI KHÔNG tự ngừng thuốc - phải hỏi bác sĩ kê đơn để cân nhắc đổi thuốc hoặc dùng thuốc trị mụn song song. Với EGFR inhibitor: kem kháng sinh + corticoid bôi nhẹ + chống nắng giảm phản ứng. Với anabolic steroid (gym): khuyên ngừng vì hậu quả lâu dài nặng. Khám da liễu để có phác đồ phù hợp với thuốc gốc đang dùng",
+    "recommended_specialty": "Da liễu phối hợp với chuyên khoa kê thuốc gốc"
+  },
+  {
+    "disease": "Mụn cám (Milia)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Nốt nhỏ trắng cứng, kích thước 1-2mm",
+      "Tập trung quanh mắt, gò má, trán",
+      "Không viêm, không đỏ, không đau",
+      "Không có lỗ thông như mụn đầu trắng thường",
+      "Tồn tại lâu, không tự nặn được"
+    ],
+    "causes": "Keratin bị giữ lại dưới da do tuyến mồ hôi/nang lông tắc kín, có thể do tự nhiên (primary) hoặc sau tổn thương da/laser/bỏng (secondary)",
+    "severity": "Nhẹ - chủ yếu thẩm mỹ",
+    "advice": "Khác với mụn đầu trắng - milia không có lỗ thông nên không nặn được. Cần đến phòng khám da liễu để được chích nhẹ bằng kim vô trùng hoặc dùng laser CO2 nhỏ. Tại nhà: Retinoid bôi và AHA giúp ngăn ngừa milia mới. Tránh kem dưỡng quanh mắt quá đặc",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Rosacea (Chứng đỏ mặt - hay nhầm với mụn)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Da đỏ ửng dai dẳng ở giữa mặt (mũi, má, trán, cằm)",
+      "Mạch máu giãn nổi rõ (telangiectasia)",
+      "Sẩn đỏ, mụn mủ giống mụn nhưng KHÔNG có mụn đầu đen",
+      "Cảm giác nóng rát, châm chích khi ăn cay, uống rượu, ra nắng",
+      "Có thể kèm đỏ mắt, khô mắt (rosacea ở mắt)",
+      "Da mũi dày lên ở giai đoạn muộn (rhinophyma)"
+    ],
+    "causes": "Rối loạn mạch máu và viêm thần kinh - mạch máu, ve Demodex tăng sinh, nhạy cảm với UV, yếu tố di truyền, tác nhân kích phát: nóng/lạnh, đồ cay, rượu, stress, vận động mạnh",
+    "severity": "Trung bình - mạn tính",
+    "advice": "Phân biệt rất quan trọng vì điều trị khác mụn - không dùng Benzoyl Peroxide nồng độ cao hay Retinoid mạnh sẽ làm nặng hơn. Dùng Metronidazole bôi, Azelaic Acid, Ivermectin bôi. Trường hợp nặng: Doxycycline liều thấp hoặc Isotretinoin liều thấp. Tránh tác nhân kích phát, chống nắng vật lý nghiêm ngặt, chăm sóc da dịu nhẹ với ceramide",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Viêm nang lông (Folliculitis - hay nhầm với mụn mủ)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Sẩn mủ nhỏ ở chân lông, có lông mọc ở giữa",
+      "Tập trung ở vùng có nhiều lông: cằm, ria mép, hai bên má (nam)",
+      "Có thể ngứa hoặc đau nhẹ",
+      "Khác mụn ở chỗ luôn có lông trong tổn thương",
+      "Có thể do vi khuẩn (tụ cầu), nấm hoặc virus"
+    ],
+    "causes": "Vi khuẩn Staphylococcus aureus, nấm men (Malassezia), Pseudomonas (sau tắm bồn), do cạo râu sai cách làm xước nang lông, mặc đồ bó sát đổ mồ hôi, dùng dầu/sáp lên da",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Phân biệt vì điều trị khác mụn. Vệ sinh sạch dụng cụ cạo râu, cạo theo chiều lông mọc. Sữa rửa mặt chứa Benzoyl Peroxide hoặc kháng khuẩn nhẹ. Trường hợp do vi khuẩn cần kháng sinh bôi (Mupirocin, Clindamycin) hoặc uống. Nếu do nấm cần Ketoconazole. Tránh nặn",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Viêm da quanh miệng (Perioral Dermatitis - hay nhầm với mụn quanh miệng)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Sẩn đỏ nhỏ và mụn mủ quanh miệng, cằm, có thể quanh mũi và mắt",
+      "Có vùng da bình thường sát mép môi (vùng trừ rõ ràng)",
+      "Da đỏ, khô, có thể ngứa rát, châm chích",
+      "Không có mụn đầu đen như mụn thường",
+      "Bùng phát sau dùng kem corticoid bôi mặt"
+    ],
+    "causes": "Lạm dụng corticoid bôi mặt, kem đánh răng chứa fluor, mỹ phẩm gây kích ứng, nội tiết, kháng sinh dài hạn",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Quan trọng nhất là NGỪNG corticoid ngay (giảm dần nếu dùng lâu), ngừng các sản phẩm chăm sóc cầu kỳ - chỉ dùng sữa rửa mặt nhẹ và nước. Đổi kem đánh răng không fluor thử trong 2-4 tuần. Bác sĩ có thể kê Doxycycline uống, Erythromycin hoặc Metronidazole bôi. Kiên nhẫn 6-8 tuần",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Dày sừng nang lông (Keratosis Pilaris - hay nhầm với mụn ẩn)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Nhiều nốt nhỏ sần sùi như da gà",
+      "Tập trung ở mặt ngoài cánh tay, đùi, mông, hai bên má",
+      "Da khô, có thể đỏ nhẹ quanh nốt",
+      "Không viêm, không mủ, không đau",
+      "Tồn tại nhiều năm, có thể từ nhỏ"
+    ],
+    "causes": "Rối loạn dày sừng nang lông do di truyền (autosomal dominant), keratin tích tụ bít miệng nang lông, nặng hơn khi da khô, mùa đông",
+    "severity": "Nhẹ - chủ yếu thẩm mỹ",
+    "advice": "Phân biệt với mụn ẩn ở chỗ KP có ở cả tay-đùi và không phát triển thành mụn viêm. Dùng kem dưỡng chứa Urea 10-20%, AHA (Lactic Acid), Salicylic Acid. Tắm nước ấm vừa phải, tránh chà xát mạnh. Bệnh không khỏi hoàn toàn nhưng kiểm soát được. Có xu hướng giảm theo tuổi",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Pseudofolliculitis Barbae (Mụn do cạo râu - hay nhầm với mụn cằm)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Sẩn đỏ và mụn mủ nhỏ tập trung ở vùng râu (cằm, cổ, hàm)",
+      "Có sợi lông cong quặp vào da hoặc đâm ngược",
+      "Đau, ngứa, có thể chảy máu khi cạo",
+      "Để lại thâm và sẹo nhỏ",
+      "Hay gặp ở nam giới có lông xoăn, da sẫm màu",
+      "Bùng phát mạnh sau cạo râu"
+    ],
+    "causes": "Lông xoăn (đặc biệt nam Phi-Á) sau khi cạo cụt sẽ cong và đâm ngược vào da gây viêm, cạo quá sát, cạo ngược chiều lông, dùng dao cạo cùn",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Phân biệt vì điều trị khác mụn. Hạn chế cạo nếu có thể, hoặc cạo theo chiều lông mọc với dao bén, không kéo căng da. Thay bằng máy cạo điện để râu dài 1mm. Trước cạo: chườm khăn ấm, dùng gel cạo. Sau cạo: bôi BHA, kháng sinh nhẹ. Triệt lông laser là giải pháp dứt điểm. Tránh nhổ lông quặp",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Tăng sản tuyến bã (Sebaceous Hyperplasia - hay nhầm với mụn ẩn)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Sẩn vàng nhạt mềm, đỉnh lõm xuống ở giữa (giống miệng giếng)",
+      "Kích thước 2-5mm, có thể có mạch máu nhỏ trên bề mặt",
+      "Tập trung ở trán, má, mũi",
+      "Không viêm, không đau, không mủ",
+      "Tồn tại lâu dài, hay gặp ở người trên 40 tuổi",
+      "Khác mụn đầu trắng ở chỗ có vùng lõm trung tâm và mạch máu"
+    ],
+    "causes": "Tuyến bã nhờn phình to do lão hóa và ảnh hưởng UV, có thể tăng ở người dùng Cyclosporine, người có cơ địa da dầu",
+    "severity": "Nhẹ - chỉ ảnh hưởng thẩm mỹ",
+    "advice": "Bệnh lành tính, không cần điều trị y khoa. Nếu muốn loại bỏ vì thẩm mỹ: laser CO2 fractional, đốt điện (electrocautery), TCA chấm điểm tại phòng khám da liễu. Tránh tự can thiệp tại nhà. Chống nắng đầy đủ để hạn chế tăng thêm. Đi khám nếu sẩn lớn nhanh hoặc loét để loại trừ ung thư da basal cell",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Acne Agminata (Lupus Miliaris Disseminatus Faciei - hay nhầm với mụn viêm)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Sẩn nhỏ màu vàng-nâu, kích thước 1-3mm, đối xứng",
+      "Tập trung quanh mắt, mí mắt, mũi, cằm",
+      "Khi ấn kính lên (diascopy) thấy màu táo cooked",
+      "Không có mụn đầu đen, không mủ điển hình",
+      "Tự khỏi sau 1-2 năm nhưng để lại sẹo lõm",
+      "Hiếm gặp, hay gặp ở người trẻ 20-40 tuổi"
+    ],
+    "causes": "Cơ chế chưa rõ - có thể là phản ứng granulomatous đặc biệt liên quan đến nang lông, không liên quan đến lao mặc dù tên gọi cũ là lupus miliaris",
+    "severity": "Trung bình - ảnh hưởng thẩm mỹ lâu dài",
+    "advice": "Phân biệt khó, cần sinh thiết da để xác định. Điều trị khó hơn mụn thường: corticoid bôi, Tacrolimus bôi, Doxycycline uống, Isotretinoin liều thấp dài hạn, dapsone. Bệnh tự khỏi sau 1-2 năm nhưng nếu để lại sẹo cần laser CO2 sau khi đã ổn định. Khám da liễu chuyên sâu",
+    "recommended_specialty": "Da liễu chuyên sâu"
+  },
+  {
+    "disease": "Mụn nhũ nhi (Infantile Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn ở trẻ 3-12 tháng tuổi (sau giai đoạn sơ sinh)",
+      "Có cả mụn đầu đen và mụn đầu trắng (khác mụn sơ sinh)",
+      "Mụn viêm đỏ, đôi khi mụn nang ở má và cằm",
+      "Có thể để lại sẹo nếu không điều trị",
+      "Tồn tại nhiều tháng đến 4-5 tuổi"
+    ],
+    "causes": "Tuyến thượng thận của trẻ tạm thời sản xuất androgen (DHEA), khác với mụn sơ sinh do hormone từ mẹ. Có thể có yếu tố di truyền - cha mẹ bị mụn nặng",
+    "severity": "Trung bình - không tự khỏi như mụn sơ sinh",
+    "advice": "Cần khám da liễu nhi vì có thể để lại sẹo. KHÔNG dùng thuốc trị mụn người lớn. Điều trị nhi khoa: Erythromycin bôi, Benzoyl Peroxide nồng độ rất thấp (2.5%), trường hợp nặng cần Erythromycin uống. Nếu mụn rất nặng hoặc kèm dấu hiệu dậy thì sớm/rậm lông cần xét nghiệm hormone loại trừ rối loạn nội tiết",
+    "recommended_specialty": "Da liễu nhi kết hợp Nội tiết nhi"
+  },
+  {
+    "disease": "Mụn trẻ em giữa (Mid-Childhood Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn xuất hiện ở trẻ 1-7 tuổi - giai đoạn KHÔNG nên có mụn",
+      "Mụn viêm, mụn đầu đen-đầu trắng",
+      "Có thể kèm dấu hiệu dậy thì sớm: lông mu, lông nách, mùi cơ thể",
+      "Có thể tăng chiều cao bất thường",
+      "Là dấu hiệu cảnh báo đỏ về nội tiết"
+    ],
+    "causes": "Đây là cảnh báo đỏ - thường do bệnh lý nội tiết tiềm ẩn: tăng sản tuyến thượng thận bẩm sinh (CAH), dậy thì sớm trung ương, u tuyến thượng thận hoặc buồng trứng/tinh hoàn, hội chứng Cushing",
+    "severity": "Nặng - phải điều tra nguyên nhân",
+    "advice": "BẮT BUỘC khám nội tiết nhi và da liễu nhi sớm. Xét nghiệm cần làm: DHEA-S, testosterone toàn phần và tự do, 17-OH-progesterone, cortisol sáng, ACTH, theo dõi chiều cao - cân nặng và tuổi xương. Có thể cần siêu âm/MRI ổ bụng tìm u. Điều trị nguyên nhân là chính, kết hợp điều trị mụn nhẹ nhàng phù hợp tuổi",
+    "recommended_specialty": "Nội tiết nhi kết hợp Da liễu nhi"
+  },
+  {
+    "disease": "Mụn tiền mãn kinh và mãn kinh (Perimenopausal/Menopausal Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn xuất hiện hoặc tái phát ở phụ nữ 40-55 tuổi",
+      "Tập trung ở vùng cằm, hàm dưới, cổ",
+      "Mụn viêm sâu, ít mụn đầu đen",
+      "Da khô và mỏng hơn trước",
+      "Kèm các triệu chứng tiền mãn kinh: bốc hỏa, mất ngủ, kinh nguyệt rối loạn"
+    ],
+    "causes": "Estrogen giảm trong khi androgen (testosterone, DHEA) tương đối ổn định, làm tỷ lệ androgen/estrogen tăng. Da mất collagen và lipid, hàng rào da yếu hơn",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Retinoid bôi nồng độ thấp (Adapalene 0.1%) ban đêm, kết hợp dưỡng ẩm phục hồi hàng rào da với ceramide, peptide. Spironolactone uống rất hiệu quả cho nhóm này. Liệu pháp hormone thay thế (HRT) có thể giúp nhưng cần thảo luận nguy cơ với bác sĩ phụ khoa. Tránh sản phẩm khô da",
+    "recommended_specialty": "Da liễu kết hợp Sản phụ khoa"
+  },
+  {
+    "disease": "Mụn ngược / Hidradenitis Suppurativa (Acne Inversa)",
+    "category": "acne",
+    "symptoms": [
+      "Nốt viêm sâu tái đi tái lại ở nách, bẹn, dưới ngực, mông, hậu môn",
+      "Áp xe vỡ chảy mủ, dịch hôi",
+      "Đường hầm dưới da nối các tổn thương (sinus tract)",
+      "Sẹo cầu nối dày, biến dạng",
+      "Đau nhiều, ảnh hưởng nặng chất lượng sống",
+      "Hay khởi phát tuổi 18-29, nữ gấp đôi nam"
+    ],
+    "causes": "Bệnh viêm mạn của nang lông và tuyến mồ hôi đỉnh, di truyền (30-40%), hút thuốc (yếu tố nguy cơ mạnh nhất), béo phì, rối loạn hormone. Tuy gọi là 'acne inversa' nhưng cơ chế khác mụn vulgaris",
+    "severity": "Trung bình đến rất nặng - bệnh mạn tính suốt đời",
+    "advice": "Chẩn đoán đúng quan trọng vì bệnh nhân thường bị nhầm và điều trị sai nhiều năm. Bỏ thuốc lá là can thiệp số 1. Giảm cân nếu thừa cân. Giai đoạn nhẹ (Hurley I): kháng sinh tại chỗ Clindamycin + đường uống Doxycycline. Trung bình (Hurley II): Adalimumab hoặc Infliximab. Nặng (Hurley III): phẫu thuật cắt bỏ rộng vùng tổn thương + ghép da",
+    "recommended_specialty": "Da liễu chuyên sâu"
+  },
+  {
+    "disease": "Hội chứng SAPHO",
+    "category": "acne",
+    "symptoms": [
+      "Synovitis (viêm bao hoạt dịch khớp)",
+      "Acne (mụn nặng dạng cụm, fulminans hoặc conglobata)",
+      "Pustulosis (mụn mủ lòng bàn tay - bàn chân tái phát)",
+      "Hyperostosis (tăng sản xương - hay ở khớp ức đòn)",
+      "Osteitis (viêm xương vô khuẩn)",
+      "Đau khớp xương ức, vai, cột sống",
+      "Hiếm gặp - cần đa chuyên khoa chẩn đoán"
+    ],
+    "causes": "Bệnh viêm tự miễn hiếm gặp, cơ chế chưa rõ hoàn toàn - liên quan rối loạn hệ miễn dịch bẩm sinh, có yếu tố di truyền và nhiễm trùng kích phát (Cutibacterium acnes)",
+    "severity": "Nặng - bệnh hệ thống đa cơ quan",
+    "advice": "Cần phối hợp đa chuyên khoa: da liễu, cơ xương khớp, miễn dịch. Chẩn đoán bằng MRI xương khớp, xạ hình xương, tiêu chuẩn lâm sàng. Điều trị: NSAID giảm đau khớp, Methotrexate, Sulfasalazine, anti-TNF (Adalimumab, Infliximab) khi nặng, Isotretinoin uống cho mụn. Điều trị suốt đời, kiểm soát đợt cấp",
+    "recommended_specialty": "Da liễu chuyên sâu kết hợp Cơ xương khớp - Miễn dịch"
+  },
+  {
+    "disease": "Acne Keloidalis Nuchae (Mụn sẹo lồi gáy)",
+    "category": "acne",
+    "symptoms": [
+      "Sẩn cứng, mụn mủ ở gáy và sau cổ, gần chân tóc",
+      "Tiến triển thành sẹo lồi nhỏ liên kết thành mảng dày",
+      "Có thể kèm rụng tóc sẹo (scarring alopecia) tại vùng tổn thương",
+      "Ngứa, đau, có thể chảy dịch khi viêm",
+      "Hay gặp ở nam giới có tóc xoăn cứng (Phi-Caribe-Á), 14-25 tuổi"
+    ],
+    "causes": "Lông gáy cong quặp đâm ngược vào da gây phản ứng viêm dị vật, kích thích tăng sinh sẹo lồi. Cắt tóc quá sát ở gáy, cổ áo cứng cọ xát là yếu tố thúc đẩy",
+    "severity": "Trung bình - mạn tính, ảnh hưởng thẩm mỹ và tâm lý",
+    "advice": "Quan trọng nhất là TRÁNH cắt tóc quá sát ở gáy, không cắt máy đẩy mạnh, không cổ áo cứng cọ xát. Giai đoạn sớm: corticoid bôi loại mạnh (Clobetasol), kháng sinh bôi (Clindamycin) nếu viêm. Tiêm corticoid nội tổn thương cho sẹo lồi. Trường hợp lớn: phẫu thuật cắt bỏ + đóng vết thương kỳ hai hoặc ghép da, laser triệt lông giúp phòng ngừa",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn do cường androgen (CAH, Cushing, U tuyến thượng thận)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn nặng kết hợp dấu hiệu cường androgen rõ rệt",
+      "Rậm lông kiểu nam giới: ria mép, cằm, ngực, bụng, lưng",
+      "Hói đầu kiểu nam (alopecia androgenic)",
+      "Trầm giọng, tăng cơ bắp, âm vật to (nữ)",
+      "Kinh nguyệt không đều hoặc vô kinh",
+      "Có thể kèm tăng huyết áp, mặt tròn, da bụng có vết rạn (Cushing)"
+    ],
+    "causes": "Tăng sản tuyến thượng thận bẩm sinh (CAH thiếu 21-hydroxylase), u tiết androgen ở tuyến thượng thận hoặc buồng trứng/tinh hoàn, hội chứng Cushing (tăng cortisol). Khác PCOS ở mức độ nặng và tốc độ tiến triển nhanh",
+    "severity": "Nặng - cần loại trừ khối u",
+    "advice": "Phải xét nghiệm hormone toàn diện: testosterone toàn phần và tự do, DHEA-S, 17-OH-progesterone (làm test ACTH stimulation nếu nghi CAH), cortisol sáng - tối, ACTH, prolactin. Chẩn đoán hình ảnh: siêu âm/CT/MRI tuyến thượng thận và buồng trứng tìm u. Điều trị nguyên nhân: thuốc ức chế androgen, glucocorticoid thay thế (CAH), phẫu thuật u",
+    "recommended_specialty": "Nội tiết kết hợp Da liễu"
+  },
+  {
+    "disease": "Acne Detergicans (Mụn do rửa mặt quá nhiều)",
+    "category": "acne",
+    "symptoms": [
+      "Da đỏ, kích ứng, có sẩn mủ nhỏ phân tán",
+      "Càng rửa mặt nhiều càng bị nhiều mụn",
+      "Da khô, bong vảy nhẹ, châm chích",
+      "Hay ở người mới bắt đầu trị mụn, dùng quá nhiều sản phẩm cùng lúc",
+      "Cải thiện rõ khi đơn giản hoá quy trình chăm sóc da"
+    ],
+    "causes": "Rửa mặt quá nhiều lần (>3 lần/ngày), dùng sữa rửa mặt mạnh có sulfate, chà xát kèm máy rửa mặt cứng hoặc khăn cứng, lạm dụng tẩy tế bào chết vật lý, dùng nhiều hoạt chất mạnh cùng lúc (BPO + AHA + retinoid)",
+    "severity": "Nhẹ",
+    "advice": "GIẢM rửa mặt xuống 2 lần/ngày (sáng và tối). Dùng sữa rửa mặt dịu nhẹ pH 5.5, không sulfate. Ngưng máy rửa mặt và scrub vật lý. Đơn giản hoá routine, chỉ giữ 1-2 hoạt chất mạnh. Dưỡng ẩm phục hồi hàng rào da với ceramide, panthenol. Cải thiện sau 2-4 tuần",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn do iodine và bromide (Halogenoderma)",
+    "category": "acne",
+    "symptoms": [
+      "Bùng phát đột ngột nhiều mụn mủ to, mụn loét",
+      "Có thể lan toàn thân, không chỉ ở vùng tiết bã",
+      "Tổn thương lớn hơn mụn thường, dạng u hạt (granuloma)",
+      "Đôi khi kèm sốt, đau khớp",
+      "Liên quan đến việc dùng thuốc hoặc thực phẩm chứa halogen"
+    ],
+    "causes": "Tiêu thụ quá nhiều iodine: rong biển (kombu, wakame), muối iod liều cao, vitamin tổng hợp chứa iodine, thuốc cản quang chứa iodine. Bromide: thuốc an thần cũ (bromide), một số nước ngọt chứa BVO. Hiếm hơn: fluoride, chloride",
+    "severity": "Trung bình đến nặng",
+    "advice": "Quan trọng nhất là tìm và NGỪNG nguồn halogen: rà soát thuốc đang dùng, chế độ ăn, vitamin bổ sung. Mụn cải thiện sau 2-4 tuần ngừng nguồn. Trường hợp nặng có thể cần Corticoid uống ngắn hạn để dập viêm. Bệnh nhân làm chẩn đoán hình ảnh có dùng thuốc cản quang chứa iod cần cảnh báo bác sĩ",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn do Anabolic Steroid (Bodybuilder Acne)",
+    "category": "acne",
+    "symptoms": [
+      "Mụn nang nặng tập trung chủ yếu ở thân: vai, ngực trên, lưng trên",
+      "Mụn đỏ to, đau, có thể loét và chảy mủ",
+      "Vai rộng, cơ bắp tăng nhanh bất thường",
+      "Kèm rụng tóc kiểu nam sớm",
+      "Có thể có nữ hóa tuyến vú ở nam (gynecomastia)",
+      "Ở nữ: rậm lông, trầm giọng, vô kinh"
+    ],
+    "causes": "Sử dụng testosterone, anabolic-androgenic steroid (Trenbolone, Dianabol, Anadrol...) để tập gym/thể hình. Hormone ngoại sinh kích thích tuyến bã nhờn cực mạnh, đặc biệt vùng thân",
+    "severity": "Nặng - kèm tác hại sức khỏe nghiêm trọng",
+    "advice": "Phải NGỪNG sử dụng anabolic steroid - đây là nguyên nhân chính, không thể trị mụn dứt điểm nếu vẫn dùng. Mụn có thể tồn tại nhiều tháng sau ngừng. Isotretinoin uống là điều trị chính. Cần tư vấn về tác hại lâu dài: bệnh tim mạch, gan, vô sinh, rối loạn tâm thần, tử vong sớm. Hỗ trợ tâm lý cai bỏ",
+    "recommended_specialty": "Da liễu chuyên sâu kết hợp Nội khoa"
+  },
+  {
+    "disease": "Acne Necrotica (Acne Necrotica Miliaris)",
+    "category": "acne",
+    "symptoms": [
+      "Sẩn đỏ tím nhỏ ở da đầu, trán, gần chân tóc, vành tai",
+      "Đóng vảy đen hoại tử ở giữa sẩn",
+      "Bong vảy để lại sẹo điểm nhỏ varioliform (giống đậu mùa)",
+      "Ngứa, đôi khi đau",
+      "Tái phát mạn tính"
+    ],
+    "causes": "Phản ứng viêm hoại tử ở nang lông, có thể liên quan tụ cầu vàng, yếu tố cơ địa và miễn dịch. Hiếm gặp",
+    "severity": "Trung bình - mạn tính",
+    "advice": "Khám da liễu để chẩn đoán phân biệt với varicella, herpes, viêm nang lông. Có thể cần sinh thiết. Điều trị: kháng sinh đường uống Doxycycline 50-100mg, Erythromycin, đôi khi cần Isotretinoin liều thấp. Kháng sinh bôi tại chỗ. Tránh gãi, cào để giảm sẹo",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Solid Facial Edema (Bệnh Morbihan)",
+    "category": "acne",
+    "symptoms": [
+      "Sưng phù dai dẳng vùng giữa mặt: trán, gốc mũi, má trên, mí mắt",
+      "Sưng cứng KHÔNG lõm khi ấn (khác phù bình thường)",
+      "Da đỏ nhẹ, không đau",
+      "Tiến triển từ từ trong nhiều tháng đến năm",
+      "Là biến chứng hiếm của mụn nặng kéo dài hoặc rosacea",
+      "Khó điều trị, có thể vĩnh viễn nếu để lâu"
+    ],
+    "causes": "Tổn thương mạch bạch huyết do viêm mạn của mụn/rosacea kéo dài, dẫn đến rò rỉ và xơ hoá mô. Có thể liên quan ve Demodex",
+    "severity": "Trung bình - khó hồi phục nếu chậm trễ",
+    "advice": "Khó chữa, cần điều trị sớm trước khi xơ hoá. Lựa chọn: Isotretinoin liều thấp dài hạn 6-12 tháng, kết hợp Ketotifen hoặc Doxycycline. Có thể dùng kháng histamine, Prednisolone ngắn hạn. Massage dẫn lưu bạch huyết hỗ trợ. Phẫu thuật giảm phù cho trường hợp xơ hoá nặng",
+    "recommended_specialty": "Da liễu chuyên sâu"
+  },
+  {
+    "disease": "Nevus Comedonicus (Bớt mụn đầu đen bẩm sinh)",
+    "category": "acne",
+    "symptoms": [
+      "Bớt bẩm sinh dạng đường thẳng hoặc cụm có hình dáng đặc biệt",
+      "Nhiều mụn đầu đen lớn xếp dày trong vùng bớt",
+      "Phân bố không đối xứng, theo đường Blaschko",
+      "Có thể ở mặt, cổ, thân, chi",
+      "Đôi khi có mụn viêm phụ trong vùng bớt",
+      "Tồn tại từ lúc nhỏ và không tự mất"
+    ],
+    "causes": "Bất thường phát triển bẩm sinh của nang lông và tuyến bã, đột biến gen FGFR2 mosaic. Không liên quan hormone hay vệ sinh",
+    "severity": "Mỹ phẩm - bệnh lành tính",
+    "advice": "Bệnh lành tính nhưng ảnh hưởng thẩm mỹ. Nặn nhân định kỳ tại phòng khám giảm kích thước comedone. Retinoid bôi (Tretinoin, Adapalene) giảm tắc, dùng lâu dài. Trường hợp lớn cần laser CO2 fractional, dermabrasion, hoặc phẫu thuật cắt bỏ và đóng vết thương. Khám định kỳ vì hiếm có thể có biến chứng u cyst phức tạp",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Steatocystoma Multiplex (Đa nang tuyến bã)",
+    "category": "acne",
+    "symptoms": [
+      "Nhiều nang nhỏ-vừa (5-30mm) mềm, màu vàng nhạt-trong, dưới da",
+      "Tập trung ở ngực, lưng, nách, mặt, cánh tay, đùi",
+      "Khi chích vỡ chảy ra dịch dầu vàng đặc trưng",
+      "Không viêm trừ khi nhiễm trùng phụ",
+      "Khởi phát tuổi dậy thì hoặc trẻ trưởng thành",
+      "Có thể có cả trăm nang, đối xứng"
+    ],
+    "causes": "Bệnh di truyền autosomal dominant do đột biến gen keratin 17 (KRT17), liên quan hội chứng pachyonychia congenita. Tuyến bã nhờn phát triển bất thường tạo nang",
+    "severity": "Mỹ phẩm",
+    "advice": "Bệnh di truyền không khỏi hoàn toàn. Có thể chích nặn bỏ từng nang tại phòng khám da liễu, laser CO2 fractional, cắt bỏ phẫu thuật từng nang lớn. Isotretinoin liều thấp có thể giảm số lượng tạm thời nhưng không ngăn nang mới. Tránh chấn thương vùng có nang để giảm viêm",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Mụn EGFR inhibitor (Acneiform Eruption do thuốc ung thư đích)",
+    "category": "acne",
+    "symptoms": [
+      "Sẩn đỏ và mụn mủ đồng nhất, KHÔNG có mụn đầu đen",
+      "Tập trung vùng tiết bã: mặt, da đầu, ngực trên, lưng trên",
+      "Khởi phát 1-2 tuần sau bắt đầu thuốc",
+      "Có thể kèm da khô, ngứa, viêm da quanh móng",
+      "Mức độ tương quan với liều thuốc",
+      "Paradoxically: phản ứng da mạnh = thuốc hiệu quả với khối u"
+    ],
+    "causes": "Thuốc ức chế EGFR điều trị ung thư đại trực tràng, phổi, đầu cổ: cetuximab, panitumumab, erlotinib, gefitinib, afatinib, osimertinib. EGFR có vai trò trong nang lông nên ức chế gây phản ứng acneiform",
+    "severity": "Trung bình - không được tự ngừng thuốc gốc",
+    "advice": "TUYỆT ĐỐI KHÔNG tự ngừng thuốc ung thư - cần phối hợp chặt với bác sĩ ung thư. Doxycycline 100mg/ngày dự phòng từ tuần đầu thuốc. Kem corticoid bôi nhẹ (Hydrocortisone), kem dưỡng ẩm dày. Chống nắng nghiêm ngặt. Tránh sản phẩm chứa cồn, retinoid mạnh. Trường hợp nặng (grade 3): bác sĩ có thể giảm liều thuốc tạm thời, không ngừng hẳn",
+    "recommended_specialty": "Da liễu kết hợp Ung bướu"
+  },
+  {
+    "disease": "Demodex Folliculitis (Demodicosis)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Sẩn đỏ và mụn mủ nhỏ tập trung quanh mắt, gò má, cánh mũi",
+      "Da khô, bong vảy nhỏ, có cảm giác châm chích",
+      "Ngứa nhẹ đến vừa",
+      "Có thể đỏ lan toả vùng giữa mặt giống rosacea",
+      "Hay ở người suy giảm miễn dịch hoặc rosacea giai đoạn muộn",
+      "Có thể kèm viêm bờ mi"
+    ],
+    "causes": "Ve Demodex folliculorum và D. brevis bình thường có ít trên da, khi mật độ > 5/cm² gây bệnh. Nguyên nhân: suy giảm miễn dịch (HIV, hoá trị, corticoid kéo dài), tuổi cao, rosacea",
+    "severity": "Nhẹ đến trung bình",
+    "advice": "Phân biệt rất quan trọng vì điều trị khác mụn và rosacea thường. Chẩn đoán bằng soi da đếm mật độ Demodex (skin scrape, standardized skin surface biopsy). Điều trị: Ivermectin bôi 1% (Soolantra) là first-line, Permethrin 5% bôi, Metronidazole bôi. Nặng: Ivermectin uống liều 200mcg/kg, lặp lại sau 1 tuần. Vệ sinh tốt vỏ gối, khăn mặt",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Hot Tub Folliculitis (Viêm nang lông Pseudomonas)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Sẩn đỏ và mụn mủ nhỏ rải rác trên thân",
+      "Tập trung vùng tiếp xúc đồ bơi: mông, đùi, lưng, ngực",
+      "Khởi phát 1-3 ngày sau tắm bồn nước nóng / hồ bơi không vệ sinh",
+      "Ngứa nhẹ, có thể đau",
+      "Mặt thường không bị (do không ngâm)",
+      "Tự khỏi 7-14 ngày"
+    ],
+    "causes": "Pseudomonas aeruginosa từ nước tắm bồn (jacuzzi, hot tub, hồ bơi) không khử trùng đủ, đặc biệt khi pH và clo không chuẩn. Vi khuẩn xâm nhập nang lông qua da ẩm",
+    "severity": "Nhẹ - thường tự khỏi",
+    "advice": "Phân biệt với mụn viêm hoặc viêm nang lông tụ cầu. Thường tự khỏi sau 7-14 ngày, không cần điều trị đặc hiệu. Tắm sạch, mặc quần áo thoáng. Trường hợp nặng/suy giảm miễn dịch: Ciprofloxacin 500mg x 2 lần/ngày trong 7 ngày. Phòng ngừa: tránh hồ bơi/jacuzzi nghi ngờ, tắm sạch sau khi bơi",
+    "recommended_specialty": "Da liễu"
+  },
+  {
+    "disease": "Eosinophilic Folliculitis (HIV-associated)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Sẩn đỏ ngứa dữ dội, mụn mủ nhỏ ở thân trên, mặt, cổ, da đầu",
+      "Ngứa rất nặng, ảnh hưởng giấc ngủ",
+      "Tổn thương đối xứng",
+      "Có thể có vết cào do gãi nhiều",
+      "Bệnh nhân HIV/AIDS giai đoạn muộn (CD4 < 250)",
+      "Cũng có thể xảy ra ở người ghép tạng, hoá trị"
+    ],
+    "causes": "Phản ứng eosinophil quá mức ở nang lông, liên quan suy giảm miễn dịch nặng. Trong HIV: dấu hiệu CD4 thấp đáng báo động",
+    "severity": "Trung bình - dấu hiệu HIV tiến triển",
+    "advice": "BẮT BUỘC xét nghiệm HIV nếu chưa biết. Điều trị HIV bằng ART (antiretroviral therapy) là quan trọng nhất - khi CD4 phục hồi, bệnh thường tự cải thiện. Triệu chứng: Itraconazole 200mg/ngày, UVB phototherapy, Permethrin bôi, kháng histamine cho ngứa. Theo dõi với chuyên khoa truyền nhiễm",
+    "recommended_specialty": "Da liễu kết hợp Truyền nhiễm"
+  },
+  {
+    "disease": "Rosacea Phymatous (Rhinophyma - Mũi dày)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Da mũi dày lên rõ, sần sùi, lỗ chân lông to và sâu",
+      "Mũi to phình, biến dạng (rhinophyma)",
+      "Có thể lan đến cằm (gnathophyma), tai (otophyma), trán (metophyma), mí mắt (blepharophyma)",
+      "Da đỏ, có giãn mạch",
+      "Hay gặp ở nam giới >50 tuổi, hiếm ở nữ",
+      "Tiến triển từ từ trong nhiều năm"
+    ],
+    "causes": "Giai đoạn muộn của rosacea, kết hợp tăng sản tuyến bã + xơ hoá mô + viêm mạn. Yếu tố nguy cơ: nam, tuổi cao, di truyền, có thể có vai trò của rượu (không gây bệnh nhưng làm nặng)",
+    "severity": "Trung bình - chủ yếu thẩm mỹ và tâm lý",
+    "advice": "Isotretinoin liều thấp 0.1-0.3 mg/kg/ngày có thể chậm tiến triển ở giai đoạn sớm. Phẫu thuật chỉnh hình mũi cho rhinophyma đã hình thành: laser CO2 fractional, dao điện (electrocautery), dermabrasion, dao mổ chuyên dụng, cắt bỏ và tạo hình. Kết hợp điều trị rosacea cơ bản. Tránh rượu, nắng, đồ cay",
+    "recommended_specialty": "Da liễu thẩm mỹ kết hợp Phẫu thuật tạo hình"
+  },
+  {
+    "disease": "Rosacea Ocular (Rosacea ở mắt)",
+    "category": "acne_mimic",
+    "symptoms": [
+      "Đỏ mắt, khô mắt, cảm giác cộm, sạn",
+      "Cương kết mạc, nóng rát mắt",
+      "Viêm bờ mi (blepharitis), vảy quanh chân lông mi",
+      "Lẹo (chalazion), lẹo trong (hordeolum) tái phát",
+      "Có thể giảm thị lực nếu nặng (viêm giác mạc)",
+      "Khoảng 50% bệnh nhân rosacea da có rosacea ở mắt"
+    ],
+    "causes": "Phản ứng viêm mạn ở tuyến Meibomian (tuyến bã ở bờ mi), ve Demodex tăng sinh ở mi mắt, rối loạn lipid của màng nước mắt",
+    "severity": "Trung bình - có thể ảnh hưởng thị giác nếu không điều trị",
+    "advice": "Vệ sinh mi mắt 2 lần/ngày: chườm khăn ấm 5-10 phút rồi massage nhẹ bờ mi, làm sạch bằng dầu gội trẻ em pha loãng hoặc khăn vệ sinh mi chuyên dụng. Doxycycline uống liều thấp 40-100mg/ngày hiệu quả tốt và là first-line. Nước mắt nhân tạo, Cyclosporin nhỏ mắt 0.05% nếu khô. Khám nhãn khoa ngay nếu nhìn mờ hoặc đau dữ dội",
+    "recommended_specialty": "Da liễu kết hợp Nhãn khoa"
+  }
+]
